@@ -1,0 +1,169 @@
+{
+  "palettes": {
+    "sequential": {
+      "_meta": {"order": "low_to_high (light→dark)", "single_hue_max_classes": 6, "thematic_soft_max_classes": 8, "note": "Use five or six classes for discrete values. Above six, use multiple hues such as YlGnBu or PuBuGn. Use continuous_perceptual for smooth surfaces."},
+      "YlGnBu": {"5": ["#ffffcc", "#a1dab4", "#41b6c4", "#2c7fb8", "#253494"], "6": ["#ffffcc", "#c7e9b4", "#7fcdbb", "#41b6c4", "#2c7fb8", "#253494"]},
+      "Blues": {"5": ["#eff3ff", "#bdd7e7", "#6baed6", "#3182bd", "#08519c"], "6": ["#eff3ff", "#c6dbef", "#9ecae1", "#6baed6", "#3182bd", "#08519c"]},
+      "OrRd": {"5": ["#fef0d9", "#fdcc8a", "#fc8d59", "#e34a33", "#b30000"], "6": ["#fef0d9", "#fdd49e", "#fdbb84", "#fc8d59", "#e34a33", "#b30000"]},
+      "PuBuGn": {"5": ["#f6eff7", "#bdc9e1", "#67a9cf", "#1c9099", "#016c59"], "6": ["#f6eff7", "#d0d1e6", "#a6bddb", "#67a9cf", "#1c9099", "#016c59"]},
+      "continuous_perceptual": {
+        "_meta": {"order": "low_to_high", "use": "continuous_surface_only", "native_lightness": "Native viridis, cividis and batlow map low values to dark colors and high values to light colors. The HEX arrays follow this order.", "white_bg_rule": "For light lows on white paper, reverse the ramp with _r where available or rev() in R. Otherwise check the contrast of both ends against the basemap.", "note": "Use the five or six samples as interpolation stops for a continuous, perceptually uniform ramp."},
+        "viridis": {"5": ["#440154", "#3b528b", "#21918c", "#5cc863", "#fde725"], "6": ["#440154", "#414487", "#2a788e", "#22a884", "#7ad151", "#fde725"]},
+        "cividis": {"5": ["#00224e", "#434e6c", "#7d7c78", "#bbad6d", "#fee838"], "6": ["#00224e", "#35456c", "#666970", "#948e77", "#c8b866", "#fee838"]},
+        "batlow": {"5": ["#011959", "#226061", "#828231", "#f29d6b", "#fbccfb"], "6": ["#011959", "#185562", "#567647", "#b38e2f", "#fba689", "#fbccfb"]}
+      }
+    },
+    "diverging": {
+      "_meta": {"order": "low_to_high (cool negatives to warm positives)", "polarity": "Cool hues represent low or negative values and warm hues represent high or positive values. Use a light neutral midpoint when appropriate.", "center_rule": "Use a neutral center class for an odd class count and a central break for an even count. Classify the two sides of a meaningful zero separately.", "hex_order": "RdBu, PuOr and BrBG HEX arrays already run from cool to warm. Reverse only named library ramps using matplotlib_cmap or r_brewer_direction (-1).", "direction_must_be_labeled_in_legend": true},
+      "RdBu": {"low_hue": "blue", "high_hue": "red", "matplotlib_cmap": "RdBu_r", "r_brewer_direction": -1, "5": ["#0571b0", "#92c5de", "#f7f7f7", "#f4a582", "#ca0020"], "6": ["#2166ac", "#67a9cf", "#d1e5f0", "#fddbc7", "#ef8a62", "#b2182b"]},
+      "PuOr": {"low_hue": "purple", "high_hue": "orange", "matplotlib_cmap": "PuOr_r", "r_brewer_direction": -1, "5": ["#5e3c99", "#b2abd2", "#f7f7f7", "#fdb863", "#e66101"], "6": ["#542788", "#998ec3", "#d8daeb", "#fee0b6", "#f1a340", "#b35806"]},
+      "BrBG": {"low_hue": "teal", "high_hue": "brown", "matplotlib_cmap": "BrBG_r", "r_brewer_direction": -1, "5": ["#018571", "#80cdc1", "#f5f5f5", "#dfc27d", "#a6611a"], "6": ["#01665e", "#5ab4ac", "#c7eae5", "#f6e8c3", "#d8b365", "#8c510a"]},
+      "PiYG": {"low_hue": "pink", "high_hue": "green", "matplotlib_cmap": "PiYG", "r_brewer_direction": 1, "convention": "domain_specific_exception", "note": "Use PiYG only when the domain justifies its direction, for example vegetation change. Label both ends of the legend.", "5": ["#d01c8b", "#f1b6da", "#f7f7f7", "#b8e186", "#4dac26"], "6": ["#c51b7d", "#e9a3c9", "#fde0ef", "#e6f5d0", "#a1d76a", "#4d9221"]}
+    },
+    "qualitative": {
+      "_meta": {"order": "unordered categories without spectral ordering", "max_independent_classes": 8, "note": "Above eight classes, group categories or add patterns. Increase contrast for small polygons."},
+      "OkabeIto": {"8": ["#000000", "#e69f00", "#56b4e9", "#009e73", "#f0e442", "#0072b2", "#d55e00", "#cc79a7"]},
+      "Set2": {"8": ["#66c2a5", "#fc8d62", "#8da0cb", "#e78ac3", "#a6d854", "#ffd92f", "#e5c494", "#b3b3b3"]},
+      "Paired": {"10": ["#a6cee3", "#1f78b4", "#b2df8a", "#33a02c", "#fb9a99", "#e31a1c", "#fdbf6f", "#ff7f00", "#cab2d6", "#6a3d9a"]}
+    },
+    "terrain": {
+      "_meta": {"lightness": "Lightness increases with elevation.", "reversal_rule": "Label any reversal. Match the terrain ramp to the climate.", "class_derivation": "Five or six samples from continuous_stops at equal lightness intervals."},
+      "humid": {"label": "Humid or temperate terrain, from dark green lowlands through tan to white peaks", "continuous_stops": ["#1f5a2e", "#3f7a3c", "#6f9346", "#a89a52", "#c9a86c", "#e2c99b", "#ffffff"], "5": ["#1f5a2e", "#a09950", "#dabf8c", "#efe2c9", "#ffffff"], "6": ["#1f5a2e", "#7c9549", "#ceae75", "#e4cea3", "#f3e8d5", "#ffffff"]},
+      "arid": {"label": "Arid terrain, from sandy brown to near white. Avoid green lowlands.", "continuous_stops": ["#8a6a4a", "#a5825c", "#bf9c74", "#d5b78f", "#e6cdaa", "#f2e6cf", "#ffffff"], "5": ["#8a6a4a", "#c19e76", "#dfc5a0", "#f1e5cd", "#ffffff"], "6": ["#8a6a4a", "#b8956e", "#d5b68e", "#e8d2b2", "#f4ead8", "#ffffff"], "alternative": "palettes.sequential.continuous_perceptual.batlow"}
+    },
+    "semantic": {
+      "_meta": {"note": "Use these colors for basemap features, text and missing data. Show missing values with a light diagonal hatch on white and a separate legend key."},
+      "basemap_land": "#f2f1ed",
+      "basemap_water": "#cfe0ec",
+      "basemap_border": "#b8b6b0",
+      "basemap_road_minor": "#dcd9d2",
+      "nodata_fill": "#ffffff",
+      "nodata_hatch": {"color": "#9e9e9e", "angle_deg": 45, "spacing_mm": 1.5, "line_pt": 0.25},
+      "text_primary": "#1a1a1a",
+      "text_secondary": "#5a5a5a",
+      "halo_light": "#ffffff",
+      "graticule": "#c2c2c2"
+    }
+  },
+  "canvas_presets": {
+    "journal_single_col": {
+      "use": "Single journal column, 85 mm wide. Omit the internal title by default.",
+      "size_mm": {"width": 85.0, "height": 65.0},
+      "size_in": {"width": 3.35, "height": 2.56},
+      "dpi": 600,
+      "min_dpi": 300,
+      "formats": ["pdf", "svg", "tiff"],
+      "font_pt": {"title": 10, "subtitle": 9, "legend_title": 8.5, "legend_label": 7.5, "map_label": 7.5, "caption": 6.5},
+      "line_pt": {"frame": 0.5, "primary": 1.0, "secondary": 0.4, "graticule": 0.2},
+      "halo_pt": 0.5,
+      "leader_pt": 0.25,
+      "page_border_pt": 0
+    },
+    "journal_double_col": {
+      "use": "Double journal column or full page in print",
+      "size_mm": {"width": 175.0, "height": 120.0},
+      "size_in": {"width": 6.89, "height": 4.72},
+      "dpi": 600,
+      "min_dpi": 300,
+      "formats": ["pdf", "svg", "tiff"],
+      "font_pt": {"title": 16, "subtitle": 14, "legend_title": 12, "legend_label": 10, "map_label": 10, "caption": 8},
+      "line_pt": {"frame": 0.6, "primary": 1.4, "secondary": 0.5, "graticule": 0.25},
+      "halo_pt": 0.6,
+      "leader_pt": 0.25,
+      "page_border_pt": 0
+    },
+    "report_a4": {
+      "use": "A4 report page, portrait by default with a landscape option",
+      "size_mm": {"width": 210.0, "height": 297.0},
+      "size_in": {"width": 8.27, "height": 11.69},
+      "alternate_orientation": {
+        "name": "landscape",
+        "size_mm": {"width": 297.0, "height": 210.0},
+        "size_in": {"width": 11.69, "height": 8.27}
+      },
+      "dpi": 300,
+      "min_dpi": 150,
+      "formats": ["pdf", "svg", "png"],
+      "font_pt": {"title": 18, "subtitle": 14, "legend_title": 12, "legend_label": 10, "map_label": 10, "caption": 8},
+      "line_pt": {"frame": 0.6, "primary": 1.5, "secondary": 0.5, "graticule": 0.3},
+      "halo_pt": 0.75,
+      "leader_pt": 0.25,
+      "page_border_pt": 0
+    },
+    "slide_16_9": {
+      "use": "16:9 presentation slide",
+      "size_mm": {"width": 338.67, "height": 190.5},
+      "size_in": {"width": 13.333, "height": 7.5},
+      "dpi": 150,
+      "min_dpi": 96,
+      "formats": ["png", "pdf"],
+      "font_pt": {"title": 28, "subtitle": 22, "legend_title": 18, "legend_label": 14, "map_label": 14, "caption": 12},
+      "line_pt": {"frame": 0.75, "primary": 2.0, "secondary": 0.6, "graticule": 0.35},
+      "halo_pt": 1.0,
+      "leader_pt": 0.5,
+      "page_border_pt": 0
+    },
+    "poster_a1": {
+      "use": "A1 poster, 594 mm short side. An outer border is optional.",
+      "size_mm": {"width": 594.0, "height": 841.0},
+      "size_in": {"width": 23.39, "height": 33.11},
+      "dpi": 300,
+      "min_dpi": 150,
+      "formats": ["pdf", "tiff", "png"],
+      "font_pt": {"title": 72, "subtitle": 48, "legend_title": 36, "legend_label": 24, "map_label": 24, "caption": 18},
+      "line_pt": {"frame": 0.8, "primary": 3.0, "secondary": 1.4, "graticule": 0.5},
+      "halo_pt": 1.0,
+      "leader_pt": 0.75,
+      "page_border_pt": 4.0
+    }
+  },
+  "typography_defaults": {
+    "max_families": 2,
+    "pairing_rule": "Use at most one serif and one sans serif family. Keep titles, legends, source notes and scales in the same family. Avoid simulated bold and italic.",
+    "role_rules": {"latin_sans": ["Title", "Subtitle", "Legend", "Data source", "Scale bar", "Thematic symbols", "Settlements, roads and administrative features"], "latin_serif": ["Physical features and hydrography", "Long passages", "Body text for close reading"], "cjk_sans": ["Chinese titles, legends and labels"], "cjk_serif": ["Chinese long passages and physical features"]},
+    "italic_only_for": ["Hydrographic features", "Scientific species names", "Publication titles"],
+    "forbidden_font_classes": ["decorative", "script", "monospace", "Small slab serif text"],
+    "numeric_labels": {"require_tabular_figures": true, "opentype_feature": "tnum", "forbid_oldstyle_digit_fonts": ["Georgia"], "thousands_separator": true, "leading_zero_below_one": true, "decimals_not_exceed_source_precision": true},
+    "constraints": {"hard_min_pt": 6, "print_body_min_pt": 7, "lowercase_min_pt": 7, "slide_body_min_pt": 14, "poster_body_min_pt": 18, "adjacent_tier_min_step_pt": 2, "compact_tier_min_step_pt": 0.5, "bold_requires_size_step": true, "title_max_words": 10, "title_max_lines": 2},
+    "stacks": {
+      "latin_sans": {"windows": ["Arial", "Segoe UI", "Tahoma"], "macos": ["Helvetica Neue", "Helvetica", "Arial"], "linux": ["Arial", "Liberation Sans", "Noto Sans", "DejaVu Sans"]},
+      "latin_serif": {"windows": ["Times New Roman", "Georgia", "Cambria"], "macos": ["Times", "Georgia"], "linux": ["Liberation Serif", "Noto Serif", "DejaVu Serif"]},
+      "cjk_sans": {"windows": ["Source Han Sans SC", "Microsoft YaHei", "SimHei"], "macos": ["PingFang SC", "Hiragino Sans GB", "Heiti SC"], "linux": ["Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Zen Hei"]},
+      "cjk_serif": {"windows": ["Source Han Serif SC", "SimSun", "FangSong"], "macos": ["Songti SC", "STSong"], "linux": ["Noto Serif CJK SC", "Source Han Serif SC", "AR PL UMing CN"]},
+      "mixed_sans": {"windows": ["Arial", "Source Han Sans SC", "Microsoft YaHei"], "macos": ["Helvetica Neue", "PingFang SC"], "linux": ["Noto Sans", "Noto Sans CJK SC", "WenQuanYi Zen Hei"]},
+      "mixed_serif": {"windows": ["Times New Roman", "Source Han Serif SC", "SimSun"], "macos": ["Times", "Songti SC"], "linux": ["Noto Serif", "Noto Serif CJK SC"]}
+    }
+  },
+  "classification_defaults": {
+    "class_count": {"default": 5, "min": 3, "single_hue_max": 6, "multi_hue_above": 6, "soft_max": 8},
+    "unclassed_allowed_for": ["continuous_raster", "isopleth_surface", "proportional_symbol", "cartogram"],
+    "algorithms": {
+      "default": "fisher_jenks",
+      "implementation": "dynamic_programming",
+      "heavy_tail": {"method": "head_tail", "trigger_mean_share_lt": 0.4, "recurse": "head_only"},
+      "uniform": "equal_interval",
+      "comparison": {"breaks": "locked", "prefer": "quantiles", "optimal": "forbidden"},
+      "quantiles": {"ties": "keep_together"},
+      "bivariate": {"interval_method": "quantiles", "classes_per_variable": 3, "legend_cells": 9, "max_grid": "3x3", "optimal": "forbidden"},
+      "break_rules": {"interval": "half_open_(a,b]", "lower_bound_label": "prev_upper + precision_increment", "label_rule_applies_to": ["integer_values", "legend_labels"], "precision": "match_source", "coverage": "min_max", "ties": "move_whole_group", "empty_classes": "merge"}
+    },
+    "standardization": {"choropleth_metric": "rate_or_density_only", "denominator": "varies_with_unit", "preferred_units": ["percent", "per_10000", "per_100000", "per_km2"]},
+    "proportional_symbol": {"dimensions": 2, "radius_exponent": 0.5, "graduated_max_classes": 3, "legend_standard_symbols_min": 3, "overlap_opacity": 0.75, "draw_order": "large_to_small", "max_symbol": "inside_frame"},
+    "dot_density": {"symbol_size": "uniform", "legend_unit": "1 dot = N", "legend_density_boxes_min": 3, "location": "possible_locations_only", "forbidden_locations": ["water", "zero_value_units"]},
+    "contours": {"interval": "constant", "index_every": 5, "index_width_ratio": [1.5, 2.0], "index_label": "elevation", "break_alignment": "index_contours", "source": "regenerate_from_dem"},
+    "hillshade": {"azimuth_deg": 315, "azimuth_alt_deg": 337.5, "altitude_deg": 45, "oblique_relief_azimuth_deg": 225, "forbidden_azimuth_range_deg": [157.5, 180], "discouraged_azimuth_range_deg": [45, 135], "azimuth_policy": "unify_per_figure"},
+    "elevation_ramp": {"humid_palette": "palettes.terrain.humid", "arid_palette": "palettes.terrain.arid", "direction": "light_high", "reversal": "requires_legend_note", "arid_lowland_green": "forbidden"},
+    "labels": {"halo_pt_range": [0.5, 1.0], "halo_allowed_for": ["line_crossing_text", "imagery_or_hillshade_basemap"], "halo_with_shadow": "forbidden", "leader_pt": 0.25, "leaders_max": 3, "leader_arrow": "none", "point_offset_em": [0.4, 0.5], "preferred_point_quadrant": "NE", "direct_left_right": "avoid", "line_label_position": "above_upright", "area_label_edge_margin_em": 1.5, "tracking_max_x_glyph_height": 4},
+    "diverging": {"polarity": "cold_low_warm_high", "center": "neutral_lightest", "legend_direction": "required", "classes_allowed": [5, 6, 7]},
+    "cvd": {"red_green_sole_channel": "forbidden", "redundant_channel": "required", "simulate": ["protan", "deutan"]},
+    "scale_bar": {"required_on": ["planar_projected", "equal_area_local", "equidistant_local"], "forbidden_on": ["epsg_4326_unprojected", "global_small_scale"], "width_fraction_of_map": [0.15, 0.25], "ticks": "integer_dividing_total", "left_of_zero": "no_extension", "style": "slim_line_two_segment_one_number"},
+    "north_arrow": {"forbidden_on": ["converging_meridians", "global_small_scale_north_up", "continental_conic"], "required_on": ["large_scale_planar", "non_north_up"], "style": "thin_subtle", "replace_with": "light_graticule"},
+    "frame": {"neatline_pt_range": [0.5, 0.8], "page_border": "poster_only", "poster_page_border_pt_range": [3, 5], "poster_page_border_min_short_side_mm": 500, "shadows": "forbidden", "legend_title_box": "forbidden"},
+    "resolution": {"preferred_format": "vector", "vector_formats": ["pdf", "svg"], "print_min_dpi": 300, "publication_tiff_dpi": [400, 600], "screen_dpi": [96, 150]},
+    "color_mode": {"default": "sRGB", "cmyk": "printer_request_only"},
+    "basemap": {"opacity_convention": "Opacity or alpha ranges from 0 (fully transparent) to 1 (fully opaque).", "border_gray_screen": 0.3, "hillshade_opacity": [0.25, 0.45], "imagery_white_veil_opacity": [0.55, 0.6], "zoning_over_imagery_opacity": 0.3, "water_tint_opacity": [0.1, 0.3]},
+    "generalization": {"max_downscale_factor": 10, "simplify_algorithm": "douglas_peucker", "critical_points": "keep", "tolerance": "tested_at_output_scale", "orthogonal_grid": "no_global_dp", "landforms": "preserve_critical", "topology": "maintain", "contours": "regenerate_from_dem"},
+    "legend": {"forbidden_titles": ["Legend", "Key"], "title": "metric + unit/denominator", "raw_field_names": "forbidden", "classed_swatch_gap_px": 0, "qualitative_swatch": "separated", "basemap_regular_features": "excluded", "nodata_entry": "required", "pseudo_precision": "forbidden"},
+    "uncertainty": {"disclose": ["MOE", "CI", "CV"]}
+  }
+}

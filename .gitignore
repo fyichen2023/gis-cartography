@@ -1,0 +1,15 @@
+# Local environment reports and working files
+local_env_probe.json
+*_probe.json
+probe.json
+temp/
+raw_references/
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+.Renviron
+.env
+.DS_Store
+Thumbs.db
